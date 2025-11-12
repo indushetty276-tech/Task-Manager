@@ -50,7 +50,7 @@ Week3-TaskManager/
 
 Clone this repository
 
-git clone https://github.com/<your-username>/Week3-TaskManager.git
+git clone (https://github.com/indushetty276-tech/Task-Manager)
 
 
 Open the folder
@@ -76,6 +76,4 @@ Click Clear Completed or Clear All for bulk actions
 
 Reload the page — tasks will still be there!
 
-📸 Demo Preview
 
-![Task Manager Demo](file:///C:/Users/indus/OneDrive/Desktop/task_manager/index.html)
